@@ -1,4 +1,4 @@
-A 'nome' é uma empresa criada por Luca Hummel, Luca Yuki e Marcelo Coelho. O foco principal da empresa é desenvolver um sistema que acolherá chefes pelo Brasil inteiro e disponibilizará esse sistema para que clientes escolham e chamem o chefe de cozinha para trabalhar em sua casa. _melhorar_
+A 'nome' é uma empresa criada por Luca Hummel, Luca Yuki e Marcelo Coelho. O foco principal da empresa é desenvolver um sistema que acolherá farmácias pelo Brasil inteiro e disponibilizará essa plataforma para que os clientes comprem os produtos que precisam no momento e estes serão entregues na própria casa do cliente. Pretendemos facilitar a venda de produtos farmacêuticos, facilitando tanto para o estabelecimento quanto para o cliente essa relação de compra e venda de produtos. _melhorar_
 
 Quem nós somos: 
 
