@@ -10,4 +10,4 @@ Quem nós somos:
 
 ** Marcelo Henrique Lobascz Coelho **
 
-Iniciei minha vida acadêmica estudando engenharia mecânica, mas desde pequeno sempre gostei de tudo relacionado a software e hoje cursando sistemas de informação me vejo mais motivado a aprender sobre toda essa área. Costumo criar amizades por onde passo, aproveitar oportunidades que encontro pelo caminho e querendo deixar uma marca no mundo. 
+- Iniciei minha vida acadêmica estudando engenharia mecânica, mas desde pequeno sempre gostei de tudo relacionado a software e hoje cursando sistemas de informação me vejo mais motivado a aprender sobre toda essa área. Costumo criar amizades por onde passo, aproveitar oportunidades que encontro pelo caminho e querendo deixar uma marca no mundo. 
