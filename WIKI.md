@@ -14,3 +14,10 @@ Quem nós somos:
 ** Marcelo Henrique Lobascz Coelho **
 
 - Iniciei minha vida acadêmica estudando engenharia mecânica, mas desde pequeno sempre gostei de tudo relacionado a software e hoje cursando sistemas de informação me vejo mais motivado a aprender sobre toda essa área. Costumo criar amizades por onde passo, aproveitar oportunidades que encontro pelo caminho e querendo deixar uma marca no mundo. 
+
+## **PROCESSO DE NEGÓCIOS**
+
+![FarmaFacil - DiaAtivi](https://user-images.githubusercontent.com/49925583/111386419-01943b80-868b-11eb-98c4-1cc335540606.PNG)
+
+
+Vídeo explicando o processo de negócio: https://www.youtube.com/watch?v=2w9k0ZK74qo
