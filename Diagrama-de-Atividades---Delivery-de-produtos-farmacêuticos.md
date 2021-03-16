@@ -1,1 +1,1 @@
-![FarmaFacil - DiaAtivi](https://user-images.githubusercontent.com/49925583/110954244-0a9da980-8327-11eb-822b-b01182650227.PNG)
+![FarmaFacil - DiaAtivi](https://user-images.githubusercontent.com/49925583/111386419-01943b80-868b-11eb-98c4-1cc335540606.PNG)
