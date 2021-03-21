@@ -33,7 +33,7 @@ Em nossa modelagem aplicamos o padrão de análise "Order and Shipment of a Prod
 
 Portanto, o padrão de análise que utilizamos foi muito satisfatório e nos ajuda a entender como funciona um modelo de pedido e transporte de um produto.
 
-## **CICLO DE VIDA DA ENTIDADE PEDIDO - Diagrama de Estado**
+## **CICLO DE VIDA DA ENTIDADE PEDIDO - DIAGRAMA DE ESTADO**
 
 ![FarmaFacil - DiaEstadoPedi](https://user-images.githubusercontent.com/49925583/111920162-48f44080-8a6c-11eb-80e1-99683ca048c4.PNG)
 
