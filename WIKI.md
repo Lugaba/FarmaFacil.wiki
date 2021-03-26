@@ -20,14 +20,14 @@ Quem nós somos:
 
 ## **PROCESSO DE NEGÓCIOS**
 
-![FarmaFacil - DiaAtivi](https://user-images.githubusercontent.com/49925583/112394116-ee145080-8cda-11eb-808f-b730bb42b77f.PNG)
+![FarmaFacil - DiaAtivi](https://user-images.githubusercontent.com/49925583/112651420-2165f500-8e2b-11eb-9aa4-6c2a32cdf40f.PNG)
 
 
 Vídeo explicando o processo de negócio: https://www.youtube.com/watch?v=2w9k0ZK74qo
 
 ## **MODELO DE NEGÓCIOS - DOMÍNIO**
 
-![FarmaFacil - DiaDominio](https://user-images.githubusercontent.com/49925583/112395600-7d226800-8cdd-11eb-9980-6707cfa9ebf0.PNG)
+![FarmaFacil - DiaDominio](https://user-images.githubusercontent.com/49925583/112651412-2034c800-8e2b-11eb-8ab5-7753a7cc4172.PNG)
 
 Em nossa modelagem aplicamos o padrão de análise "Order and Shipment of a Product", como nosso negócio tem como base o delivery de produtos farmacêuticos  foi de extrema importância aplicarmos esse tipo de análise. Por meio deste padrão observamos que quando estamos trabalhando com delivery é essencial ter o status do pedido desde a realização até a entrega do mesmo, outro importante atributo foi o "código de pedido" que facilita para os estabelecimentos identificar cada pedido mais facilmente. Novamente, como nosso foco é delivery notamos que a localização do entregador durante todo o trajeto de transporte é importante para se ter ciência de onde o pedido está.
 
@@ -35,6 +35,6 @@ Portanto, o padrão de análise que utilizamos foi muito satisfatório e nos aju
 
 ## **CICLO DE VIDA DA ENTIDADE PEDIDO - DIAGRAMA DE ESTADO**
 
-![FarmaFacil - DiaEstadoPedi](https://user-images.githubusercontent.com/49925583/111920162-48f44080-8a6c-11eb-80e1-99683ca048c4.PNG)
+![FarmaFacil - DiaEstadoPedi](https://user-images.githubusercontent.com/49925583/112651419-2165f500-8e2b-11eb-88ac-0e60ac87ce7d.PNG)
 
 O time modelou o diagrama de estado da entidade "Pedido", concluímos que esta entidade possui estados como: Pendente, Confirmado, Em espera, Cancelado, Pago, Em preparo, Em transporte e Recebido. Todos esses estados ocorrem durante a realização do pedido até a sua entrega ao cliente.
