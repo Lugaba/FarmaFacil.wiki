@@ -29,12 +29,12 @@ Vídeo explicando o processo de negócio: https://www.youtube.com/watch?v=2w9k0Z
 
 ![FarmaFacil - DiaDominio](https://user-images.githubusercontent.com/49925583/112651412-2034c800-8e2b-11eb-8ab5-7753a7cc4172.PNG)
 
-Em nossa modelagem aplicamos o padrão de análise "Order and Shipment of a Product", como nosso negócio tem como base o delivery de produtos farmacêuticos  foi de extrema importância aplicarmos esse tipo de análise. Por meio deste padrão observamos que quando estamos trabalhando com delivery é essencial ter o status do pedido desde a realização até a entrega do mesmo, outro importante atributo foi o "código de pedido" que facilita para os estabelecimentos identificar cada pedido mais facilmente. Novamente, como nosso foco é delivery notamos que a localização do entregador durante todo o trajeto de transporte é importante para se ter ciência de onde o pedido está.
+Em nossa modelagem aplicamos o padrão de análise "Order and Shipment of a Product", como nosso negócio tem como base o delivery de produtos farmacêuticos  foi de extrema importância aplicarmos esse tipo de análise. Por meio deste padrão observamos que quando estamos trabalhando com delivery é essencial ter o status do pedido desde a realização até a entrega do mesmo e a localização do entregador durante todo o trajeto de transporte também é importante para se ter ciência de onde o pedido está.
 
-Portanto, o padrão de análise que utilizamos foi muito satisfatório e nos ajuda a entender como funciona um modelo de pedido e transporte de um produto.
+Portanto, o padrão de análise que utilizamos foi muito satisfatório e nos ajudou a entender como funciona um modelo de pedido e transporte de um produto.
 
 ## **CICLO DE VIDA DA ENTIDADE PEDIDO - DIAGRAMA DE ESTADO**
 
 ![FarmaFacil - DiaEstadoPedi](https://user-images.githubusercontent.com/49925583/112651419-2165f500-8e2b-11eb-88ac-0e60ac87ce7d.PNG)
 
-O time modelou o diagrama de estado da entidade "Pedido", concluímos que esta entidade possui estados como: Pendente, Confirmado, Em espera, Cancelado, Pago, Em preparo, Em transporte e Recebido. Todos esses estados ocorrem durante a realização do pedido até a sua entrega ao cliente.
+O time modelou o diagrama de estado da entidade "Pedido", concluímos que esta entidade possui estados como: Pendente, Confirmado, Aguardando pagamento, Cancelado, Pago, Em preparo, Aguardando retirada, Em transporte, Recebido, Esperando avaliação e avaliado. Todos esses estados ocorrem durante a realização do pedido até a sua entrega ao cliente.
