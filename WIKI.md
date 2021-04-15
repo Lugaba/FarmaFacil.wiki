@@ -1,6 +1,6 @@
 ## QUEM SOMOS NÓS?
 
-A FarmaFácil é uma empresa criada por Luca Hummel, Luca Yuki e Marcelo Coelho e possui o objetivo de facilitar o delivery de produtos farmacêuticos. O foco principal da FarmaFácil é desenvolver um sistema que acolherá farmácias pelo Brasil inteiro e disponibilizará essa plataforma para que os clientes comprem produtos que necessitam e estes serão entregues no endereço desejado. Além de conectar o cliente e a farmácia também conectaremos o entregador ao estabelecimento, facilitando a procura e escolha desses profissionais.
+A FarmaFácil é uma empresa criada por Luca Hummel, Luca Yuki e Marcelo Coelho e possui o objetivo de facilitar o delivery de produtos farmacêuticos. O foco principal da FarmaFácil é desenvolver um sistema que acolherá farmácias pelo Brasil inteiro e disponibilizará essa plataforma para que os clientes comprem produtos que necessitam utilizando catão de crédito e estes serão entregues no endereço desejado. Além de conectar o cliente e a farmácia também conectaremos o entregador ao estabelecimento, facilitando a procura e escolha desses profissionais.
 
 Pretendemos facilitar a venda de produtos farmacêuticos, agilizando e melhorando tanto para o estabelecimento quanto para o cliente essa relação de compra e venda de produtos.
 
