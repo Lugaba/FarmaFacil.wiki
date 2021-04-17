@@ -65,3 +65,25 @@ Um Entregador já está cadastrado, logado e com todas as informações cadastra
 
 CDU06 - Avaliar Pedido
 Um cliente já cadastrado e logado com todas as informações cadastradas teve seu pedido entregue. Cliente é cobrado para avaliar pedido. Pedido tem status "Esperando avaliação". Cliente avalia pedido. Pedido tem status "Avaliado".
+
+## **PROTÓTIPOS**
+
+Nossa equipe desenvolveu os três protótipos falados anteriormente, fizemos um protótipo para o Cliente, para a Farmácia e para o Entregador. Utilizamos a ferramenta Figma para desenvolver cada tela e criar a navegação entre elas. Em nossas telas fizemos wireframes mais robustos e desenvolvidos para que a representação das telas fiquem mais claras e de mais fácil entendimento.
+
+Para acessar nossos protótipos: https://www.figma.com/file/uE7PJXDyl4Y18CqCeTBJkG/DS2-FarmaFacil?node-id=0%3A1
+Também desenvolvemos um vídeo mostrando a navegação e explicando o protótipo: https://youtu.be/2nRO5CJKjGo
+
+Para mudar o tipo de usuário do protótipo mude a página na coluna esquerda:
+![Capturar](https://user-images.githubusercontent.com/49925583/115114620-b493d580-9f66-11eb-8215-a6eb3deba102.PNG)
+
+Algumas imagens:
+
+Cliente
+![ProtCli](https://user-images.githubusercontent.com/49925583/115114703-09cfe700-9f67-11eb-90a2-ac6b7ec858ec.PNG)
+
+Farmácia
+![ProtFarm](https://user-images.githubusercontent.com/49925583/115114711-12282200-9f67-11eb-9f8b-00fc8a2eed08.PNG)
+
+Entregador
+![ProtEntreg](https://user-images.githubusercontent.com/49925583/115114715-194f3000-9f67-11eb-94d1-ffae57f82fdb.PNG)
+
