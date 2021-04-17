@@ -37,3 +37,31 @@ Portanto, o padrão de análise que utilizamos foi muito satisfatório e nos aju
 ![FarmaFacil - DiaEstadoPedi](https://user-images.githubusercontent.com/49925583/112651419-2165f500-8e2b-11eb-88ac-0e60ac87ce7d.PNG)
 
 O time modelou o diagrama de estado da entidade "Pedido", concluímos que esta entidade possui estados como: Pendente, Confirmado, Aguardando pagamento, Cancelado, Pago, Em preparo, Aguardando retirada, Em transporte, Recebido, Esperando avaliação e avaliado. Todos esses estados ocorrem durante a realização do pedido até a sua entrega ao cliente.
+
+## **CASOS DE USO**
+
+A nossa equipe identificou os casos de uso principais do nosso sistema, aqueles que de fato enfatizam os objetivos e perspectivas dos usuários. Sendo assim, identificamos seis casos de usos para os nossos três tipos de usuários (Cliente, Farmácia e Entregador) que descrevem os principais objetivos deles dentro de nossa plataforma, como podemos ver no diagrama de casos de uso a seguir:
+
+![FarmaFacil - DiaCasos](https://user-images.githubusercontent.com/49925583/115113088-dc7f3b00-9f5e-11eb-9ecb-3c5cc342103e.PNG)
+
+CDU01 - Fazer Pedido
+Um cliente já cadastrado e logado com todas as informações cadastradas, escolhe uma farmácia e os produtos que quer comprar. O cliente define suas quantidades e realiza o pedido. Cliente sai com um pedido cadastrado.
+
+CDU02 - Validar Pedido
+Farmácia escolhida pelo cliente já está cadastrada, logada e com todas as informações cadastradas. Farmácia recebe um novo pedido. Farmácia valida o pedido aceitando ou negando o mesmo. Farmácia aceita pedido. Cliente tem o pedido confirmado e é cobrado para pagar.
+
+Farmácia nega pedido. Cliente tem o pedido cancelado.
+
+CDU03 - Efetuar Pagamento
+Um cliente já cadastrado e logado com todas as informações cadastradas teve seu pedido confirmado. Cliente efetua pagamento com cartão de crédito. Pagamento é confirmado. Pedido tem status de "Pago".
+
+Pagamento não é confirmado. Pedido tem status de "Cancelado".
+
+CDU04 - Liberar para entrega
+Farmácia escolhida pelo cliente já está cadastrada, logada e com todas as informações cadastradas. Farmácia recebeu confirmação do pagamento. Pedido tem status "Em preparo". Farmácia prepara o pedido. Pedido está preparado. Farmácia libera pedido para entrega. Pedido tem status de "Aguardando Retirada".
+
+CDU05 - Finalizar Entrega
+Um Entregador já está cadastrado, logado e com todas as informações cadastradas. Aceita entrega de pedido. Farmácia recebe dados do entregador. Entregador retira pedido no estabelecimento. Pedido tem status de "Em transporte". Entregador confirma a entrega. Pedido tem status de "Recebido".
+
+CDU06 - Avaliar Pedido
+Um cliente já cadastrado e logado com todas as informações cadastradas teve seu pedido entregue. Cliente é cobrado para avaliar pedido. Pedido tem status "Esperando avaliação". Cliente avalia pedido. Pedido tem status "Avaliado".
