@@ -79,11 +79,14 @@ Para mudar o tipo de usuário do protótipo mude a página na coluna esquerda:
 Algumas imagens:
 
 Cliente
+
 ![ProtCli](https://user-images.githubusercontent.com/49925583/115114703-09cfe700-9f67-11eb-90a2-ac6b7ec858ec.PNG)
 
 Farmácia
+
 ![ProtFarm](https://user-images.githubusercontent.com/49925583/115114711-12282200-9f67-11eb-9f8b-00fc8a2eed08.PNG)
 
 Entregador
+
 ![ProtEntreg](https://user-images.githubusercontent.com/49925583/115114715-194f3000-9f67-11eb-94d1-ffae57f82fdb.PNG)
 
