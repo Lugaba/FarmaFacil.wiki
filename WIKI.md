@@ -73,8 +73,11 @@ Nossa equipe desenvolveu os três protótipos falados anteriormente, fizemos um 
 Para acessar nossos protótipos: https://www.figma.com/file/uE7PJXDyl4Y18CqCeTBJkG/DS2-FarmaFacil?node-id=0%3A1
 Também desenvolvemos um vídeo mostrando a navegação e explicando o protótipo: https://youtu.be/2nRO5CJKjGo
 
-Para mudar o tipo de usuário do protótipo mude a página na coluna esquerda:
+Para mudar o tipo de usuário do protótipo mude a página na coluna esquerda (com conta logada):
 ![Capturar](https://user-images.githubusercontent.com/49925583/115114620-b493d580-9f66-11eb-8215-a6eb3deba102.PNG)
+
+Para mudar o tipo de usuário do protótipo mude a página clicando e segurando no ícone do Figma (sem conta logada):
+![Sem título](https://user-images.githubusercontent.com/49925583/115382670-53a90f00-a1ab-11eb-9519-88bb664c9869.png)
 
 Algumas imagens:
 
