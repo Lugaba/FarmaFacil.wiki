@@ -87,7 +87,7 @@ Cliente
 
 Farmácia
 
-![ProtFarm](https://user-images.githubusercontent.com/49925583/115114711-12282200-9f67-11eb-9f8b-00fc8a2eed08.PNG)
+![ProtFarm](https://user-images.githubusercontent.com/49925583/115409492-2dde3300-a1c8-11eb-8959-5b73dfafbdc4.PNG)
 
 Entregador
 
