@@ -26,7 +26,7 @@ Vídeo explicando o processo de negócio: https://youtu.be/L73zSXdb1co
 
 ## **MODELO DE NEGÓCIOS - DOMÍNIO**
 
-![FarmaFacil - DiaDominio](https://user-images.githubusercontent.com/49925583/115034083-7ed8e900-9ea1-11eb-94be-eda1b9fc63b7.PNG)
+![FarmaFacil - DiaDominio1](https://user-images.githubusercontent.com/49925583/115409604-49493e00-a1c8-11eb-9a0c-5ed71f7357c5.PNG)
 
 Em nossa modelagem aplicamos o padrão de análise "Order and Shipment of a Product", como nosso negócio tem como base o delivery de produtos farmacêuticos  foi de extrema importância aplicarmos esse tipo de análise. Por meio deste padrão observamos que quando estamos trabalhando com delivery é essencial ter o status do pedido desde a realização até a entrega do mesmo e a localização do entregador durante todo o trajeto de transporte também é importante para se ter ciência de onde o pedido está.
 
