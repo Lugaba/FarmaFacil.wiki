@@ -72,27 +72,24 @@ A nossa equipe identificou os casos de uso principais do nosso sistema, aqueles 
 
 ![FarmaFacil - DiaCasos](https://user-images.githubusercontent.com/49925583/118285223-9b1f7400-b4a7-11eb-8644-787fafebaff6.PNG)
 
-CDU01 - Fazer Pedido
-Um cliente já cadastrado e logado com todas as informações cadastradas, escolhe uma farmácia e os produtos que quer comprar. O cliente define suas quantidades e realiza o pedido. Cliente sai com um pedido cadastrado.
+CDU01 - Realizar Pedido
+Um cliente já cadastrado com todas suas informações já cadastradas, realiza o seu login, busca e escolhe uma farmácia. Busca e escolhe os produtos que quer comprar. O cliente define suas quantidades e realiza o pedido. Cliente realiza pagamento com cartão de crédito. Cliente sai com um pedido cadastrado e pago.
 
-CDU02 - Validar Pedido
-Farmácia escolhida pelo cliente já está cadastrada, logada e com todas as informações cadastradas. Farmácia recebe um novo pedido. Farmácia valida o pedido aceitando ou negando o mesmo. Farmácia aceita pedido. Cliente tem o pedido confirmado e é cobrado para pagar.
+CDU02 - Avaliar pedido
+Um cliente já cadastrado com todas suas informações já cadastradas, realiza o seu login, clica em avaliar pedido, insere os dados de sua avaliação e clica em enviar avaliação. Cliente conclui todas as etapas do pedido.
 
-Farmácia nega pedido. Cliente tem o pedido cancelado.
+CDU03 - Confirmar Pedido
+Farmácia escolhida pelo cliente já está cadastrada com todas as informações cadastradas, realiza o seu login. Farmácia recebe um novo pedido. Farmácia busca pedido. Farmácia aceita pedido. Cliente tem o pedido confirmado e é cobrado para pagar.
 
-CDU03 - Efetuar Pagamento
-Um cliente já cadastrado e logado com todas as informações cadastradas teve seu pedido confirmado. Cliente efetua pagamento com cartão de crédito. Pagamento é confirmado. Pedido tem status de "Pago".
+CDU04 - Liberar Pedido
+Farmácia escolhida pelo cliente já está cadastrada com todas as informações cadastradas, realiza o seu login. Farmácia recebeu confirmação do pagamento. Pedido tem status "Em preparo". Farmácia prepara o pedido. Pedido está preparado. Farmácia libera pedido para entrega. Pedido tem status de "Aguardando Retirada".
 
-Pagamento não é confirmado. Pedido tem status de "Cancelado".
+CDU05 - Realizar Cadastro
+Entregador clica em cadastrar. Entregador insere os dados solicitados. Entregador envia seus dados solicitando cadastro. Entregador sai com uma nova conta.
 
-CDU04 - Liberar para entrega
-Farmácia escolhida pelo cliente já está cadastrada, logada e com todas as informações cadastradas. Farmácia recebeu confirmação do pagamento. Pedido tem status "Em preparo". Farmácia prepara o pedido. Pedido está preparado. Farmácia libera pedido para entrega. Pedido tem status de "Aguardando Retirada".
+CDU06 - Finalizar Entrega
+Um Entregador já está cadastrado com todas as suas informações cadastradas, realiza o seu login. Busca pedido por local. Aceita entrega de pedido. Farmácia recebe dados do entregador. Entregador retira pedido no estabelecimento. Pedido tem status de "Em transporte". Entregador confirma a entrega. Pedido tem status de "Recebido".
 
-CDU05 - Finalizar Entrega
-Um Entregador já está cadastrado, logado e com todas as informações cadastradas. Aceita entrega de pedido. Farmácia recebe dados do entregador. Entregador retira pedido no estabelecimento. Pedido tem status de "Em transporte". Entregador confirma a entrega. Pedido tem status de "Recebido".
-
-CDU06 - Avaliar Pedido
-Um cliente já cadastrado e logado com todas as informações cadastradas teve seu pedido entregue. Cliente é cobrado para avaliar pedido. Pedido tem status "Esperando avaliação". Cliente avalia pedido. Pedido tem status "Avaliado".
 
 ## **DIAGRAMAS DE SEQUÊNCIA INICIAL**
 
