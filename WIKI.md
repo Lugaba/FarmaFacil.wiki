@@ -26,7 +26,7 @@ Vídeo explicando o processo de negócio: https://youtu.be/L73zSXdb1co
 
 ## **MODELO DE NEGÓCIOS - DOMÍNIO**
 
-![FarmaFacil - DiaDominio1](https://user-images.githubusercontent.com/49925583/115409604-49493e00-a1c8-11eb-9a0c-5ed71f7357c5.PNG)
+![FarmaFacil - DiaDominio1](https://user-images.githubusercontent.com/49925583/119157295-6ec9a180-ba2b-11eb-9ee7-44b3748b74c8.PNG)
 
 Em nossa modelagem aplicamos o padrão de análise "Order and Shipment of a Product", como nosso negócio tem como base o delivery de produtos farmacêuticos  foi de extrema importância aplicarmos esse tipo de análise. Por meio deste padrão observamos que quando estamos trabalhando com delivery é essencial ter o status do pedido desde a realização até a entrega do mesmo e a localização do entregador durante todo o trajeto de transporte também é importante para se ter ciência de onde o pedido está.
 
@@ -99,3 +99,12 @@ Um Entregador já está cadastrado com todas as suas informações cadastradas, 
 ![LiberarEntrega](https://user-images.githubusercontent.com/49925583/118285436-cd30d600-b4a7-11eb-8aa7-0acfea04adc3.PNG)
 ![RealizarCadastro](https://user-images.githubusercontent.com/49925583/118285447-d28e2080-b4a7-11eb-8852-ffdd04dd8bc8.PNG)
 ![FinalizarEntrega](https://user-images.githubusercontent.com/49925583/118285466-d9b52e80-b4a7-11eb-9a79-bce3fc133119.PNG)
+
+## **DIAGRAMAS DE SEQUÊNCIA - CASOS DE USO**
+
+![RealizarPedido - DS](https://user-images.githubusercontent.com/49925583/119157504-a20c3080-ba2b-11eb-8f43-5231c3c79b5d.PNG)
+![AvaliarPedido - DS](https://user-images.githubusercontent.com/49925583/119157890-03340400-ba2c-11eb-8af4-c661cfda0b50.PNG)
+![ConfirmarPedido - DS](https://user-images.githubusercontent.com/49925583/119157898-05965e00-ba2c-11eb-81b3-e23fd0c994d3.PNG)
+![LiberarEntrega - DS](https://user-images.githubusercontent.com/49925583/119157903-06c78b00-ba2c-11eb-8848-f03fa0ccc13f.PNG)
+![RealizarCadastro - DS](https://user-images.githubusercontent.com/49925583/119157910-08914e80-ba2c-11eb-9969-e933aec84a47.PNG)
+![FinalizarEntrega - DS](https://user-images.githubusercontent.com/49925583/119157914-09c27b80-ba2c-11eb-8636-05c8593f3a91.PNG)
