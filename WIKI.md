@@ -111,4 +111,12 @@ Um Entregador já está cadastrado com todas as suas informações cadastradas, 
 
 ## **MODELO DE CLASSES DE PROJETO**
 
-![ClassesDeProjeto](https://user-images.githubusercontent.com/49925583/119413320-c5510d00-bcc3-11eb-95c2-96edb40ce209.PNG)
+![ClassesDeProjeto](https://user-images.githubusercontent.com/49925583/120005896-b5c91100-bfae-11eb-99f6-2d928f8e4df8.PNG)
+
+## **DIAGRAMA DE COMPONENTES**
+
+![componentes](https://user-images.githubusercontent.com/49925583/120005740-861a0900-bfae-11eb-8edd-94d1bfd2a453.PNG)
+
+## **DIAGRAMA DE PACOTES**
+
+![pacotes](https://user-images.githubusercontent.com/49925583/120005601-5f5bd280-bfae-11eb-889f-9586fcf65635.PNG)
