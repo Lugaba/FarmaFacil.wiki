@@ -113,6 +113,8 @@ Um Entregador já está cadastrado com todas as suas informações cadastradas, 
 
 ![ClassesDeProjeto](https://user-images.githubusercontent.com/49925583/120005896-b5c91100-bfae-11eb-99f6-2d928f8e4df8.PNG)
 
+Se não estiver conseguindo ver: https://drive.google.com/file/d/1azHYH5MZiEXKBjtt3sYzPOKBD7OLNPhj/view?usp=sharing
+
 ## **DIAGRAMA DE COMPONENTES**
 
 ![componentes](https://user-images.githubusercontent.com/49925583/120005740-861a0900-bfae-11eb-8edd-94d1bfd2a453.PNG)
