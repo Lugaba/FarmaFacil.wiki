@@ -94,6 +94,7 @@ Um Entregador já está cadastrado com todas as suas informações cadastradas, 
 ## **DIAGRAMAS DE SEQUÊNCIA INICIAL**
 
 ![RealizarPedido](https://user-images.githubusercontent.com/49925583/120007473-52d87980-bfb0-11eb-8e82-417276132c8e.PNG)
+
 ![AvaliarPedido](https://user-images.githubusercontent.com/49925583/120007491-5835c400-bfb0-11eb-8f50-f0f80643d11c.PNG)
 ![ConfirmarPedido](https://user-images.githubusercontent.com/49925583/120007507-5d930e80-bfb0-11eb-9334-f14f783daadc.PNG)
 ![LiberarEntrega](https://user-images.githubusercontent.com/49925583/120007518-61bf2c00-bfb0-11eb-882b-8fafa4fd8085.PNG)
