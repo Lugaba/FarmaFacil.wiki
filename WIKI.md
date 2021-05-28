@@ -102,12 +102,12 @@ Um Entregador já está cadastrado com todas as suas informações cadastradas, 
 
 ## **DIAGRAMAS DE SEQUÊNCIA - CASOS DE USO**
 
-![RealizarPedido - DS](https://user-images.githubusercontent.com/49925583/119157504-a20c3080-ba2b-11eb-8f43-5231c3c79b5d.PNG)
-![AvaliarPedido - DS](https://user-images.githubusercontent.com/49925583/119157890-03340400-ba2c-11eb-8af4-c661cfda0b50.PNG)
-![ConfirmarPedido - DS](https://user-images.githubusercontent.com/49925583/119157898-05965e00-ba2c-11eb-81b3-e23fd0c994d3.PNG)
-![LiberarEntrega - DS](https://user-images.githubusercontent.com/49925583/119157903-06c78b00-ba2c-11eb-8848-f03fa0ccc13f.PNG)
-![RealizarCadastro - DS](https://user-images.githubusercontent.com/49925583/119157910-08914e80-ba2c-11eb-9969-e933aec84a47.PNG)
-![FinalizarEntrega - DS](https://user-images.githubusercontent.com/49925583/119157914-09c27b80-ba2c-11eb-8636-05c8593f3a91.PNG)
+![RealizarPedido - DS](https://user-images.githubusercontent.com/49925583/120006520-58818f80-bfaf-11eb-8ab2-221308d279be.PNG)
+![AvaliarPedido - DS](https://user-images.githubusercontent.com/49925583/120006518-58818f80-bfaf-11eb-85eb-eef33c5d9a00.PNG)
+![ConfirmarPedido - DS](https://user-images.githubusercontent.com/49925583/120006516-57e8f900-bfaf-11eb-958b-75a612fc890a.PNG)
+![LiberarEntrega - DS](https://user-images.githubusercontent.com/49925583/120006515-57e8f900-bfaf-11eb-8720-ea1f7a810ec6.PNG)
+![RealizarCadastro - DS](https://user-images.githubusercontent.com/49925583/120006510-57506280-bfaf-11eb-9f86-76d362cc7d8c.PNG)
+![FinalizarEntrega - DS](https://user-images.githubusercontent.com/49925583/120006522-591a2600-bfaf-11eb-9ddd-8ae5c459c518.PNG)
 
 ## **MODELO DE CLASSES DE PROJETO**
 
