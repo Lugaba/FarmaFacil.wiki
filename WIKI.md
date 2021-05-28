@@ -109,6 +109,8 @@ Um Entregador já está cadastrado com todas as suas informações cadastradas, 
 ![RealizarCadastro - DS](https://user-images.githubusercontent.com/49925583/120006510-57506280-bfaf-11eb-9f86-76d362cc7d8c.PNG)
 ![FinalizarEntrega - DS](https://user-images.githubusercontent.com/49925583/120006522-591a2600-bfaf-11eb-9ddd-8ae5c459c518.PNG)
 
+*Para melhor leitura dê zoom na página*
+
 ## **MODELO DE CLASSES DE PROJETO**
 
 ![ClassesDeProjeto](https://user-images.githubusercontent.com/49925583/120005896-b5c91100-bfae-11eb-99f6-2d928f8e4df8.PNG)
